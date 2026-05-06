@@ -1,0 +1,298 @@
+@import "tailwindcss";
+
+:root {
+  /* Core palette */
+  --bg-primary: #050508;
+  --bg-secondary: #0a0a0f;
+  --bg-card: rgba(255,255,255,0.025);
+  --bg-card-hover: rgba(255,255,255,0.045);
+
+  /* Accent colors */
+  --accent-cyan: #00f5ff;
+  --accent-purple: #8b5cf6;
+  --accent-pink: #f472b6;
+  --accent-green: #10b981;
+
+  /* Text */
+  --text-primary: #ededf5;
+  --text-secondary: #7e7e96;
+  --text-muted: #3e3e54;
+
+  /* Borders */
+  --border: rgba(255,255,255,0.05);
+  --border-active: rgba(0,245,255,0.2);
+
+  /* Gradients */
+  --grad-cyan: linear-gradient(135deg, #00f5ff, #0080ff);
+  --grad-purple: linear-gradient(135deg, #8b5cf6, #ec4899);
+
+  /* Glow — toned way down */
+  --glow-cyan: 0 0 16px rgba(0,245,255,0.15);
+  --glow-purple: 0 0 16px rgba(139,92,246,0.15);
+
+  /* Fonts */
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Spacing scale */
+  --section-py: 180px;
+  --section-py-mobile: 112px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── Light mode token overrides ──────────────────────────── */
+[data-theme="light"] {
+  --bg-primary: #f5f7ff;
+  --bg-secondary: #ebedf8;
+  --bg-card: rgba(255,255,255,0.75);
+  --bg-card-hover: rgba(255,255,255,0.95);
+
+  --text-primary: #0c0c1d;
+  --text-secondary: #4a4a6a;
+  --text-muted: #8888aa;
+
+  --border: rgba(0,0,0,0.07);
+  --border-active: rgba(14,165,233,0.35);
+
+  --accent-cyan: #0284c7;
+  --accent-purple: #7c3aed;
+  --accent-green: #059669;
+  --accent-pink: #db2777;
+
+  --glow-cyan: 0 0 16px rgba(2,132,199,0.15);
+  --glow-purple: 0 0 16px rgba(124,58,237,0.15);
+
+  --grad-cyan: linear-gradient(135deg, #0284c7, #6366f1);
+  --grad-purple: linear-gradient(135deg, #7c3aed, #db2777);
+}
+
+[data-theme="light"] body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+[data-theme="light"] ::-webkit-scrollbar-thumb {
+  background: rgba(2,132,199,0.35);
+}
+
+[data-theme="light"] .bg-grid {
+  background-image:
+    linear-gradient(rgba(0,0,0,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,0,0,0.04) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+[data-theme="light"] .glass {
+  background: rgba(255,255,255,0.6);
+  border: 1px solid rgba(0,0,0,0.07);
+}
+
+[data-theme="light"] .card {
+  background: rgba(255,255,255,0.75);
+  border-color: rgba(0,0,0,0.06);
+}
+
+[data-theme="light"] .card:hover {
+  background: rgba(255,255,255,0.95);
+  border-color: rgba(2,132,199,0.2);
+}
+
+[data-theme="light"] .tech-badge {
+  background: rgba(2,132,199,0.08);
+  border-color: rgba(2,132,199,0.2);
+}
+
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.7;
+  overflow-x: hidden;
+  cursor: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 3px; }
+::-webkit-scrollbar-track { background: var(--bg-primary); }
+::-webkit-scrollbar-thumb { background: rgba(0,245,255,0.3); border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(139,92,246,0.4); }
+
+/* Selection */
+::selection {
+  background: rgba(0,245,255,0.12);
+  color: var(--accent-cyan);
+}
+
+/* Utility classes */
+.font-display { font-family: var(--font-display); }
+.font-mono    { font-family: var(--font-mono); }
+
+.text-gradient-cyan {
+  background: var(--grad-cyan);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.text-gradient-purple {
+  background: var(--grad-purple);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.glass {
+  background: rgba(255,255,255,0.025);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border);
+}
+
+/* Section container — consistent max-width + padding across all sections */
+.section-container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+@media (max-width: 768px) {
+  .section-container {
+    padding: 0 24px;
+  }
+}
+
+/* Standard section vertical padding */
+.section-py {
+  padding-top: var(--section-py);
+  padding-bottom: var(--section-py);
+}
+
+@media (max-width: 768px) {
+  .section-py {
+    padding-top: var(--section-py-mobile);
+    padding-bottom: var(--section-py-mobile);
+  }
+}
+
+/* Section label (e.g. "01 / ABOUT") */
+.section-label {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.3em;
+  color: var(--accent-cyan);
+  margin-bottom: 16px;
+}
+
+/* Section title */
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+  margin-bottom: 20px;
+}
+
+/* Section subtitle */
+.section-subtitle {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: var(--text-secondary);
+  max-width: 560px;
+  margin-bottom: 64px;
+}
+
+/* Card base */
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 32px;
+  transition: border-color 0.3s ease, background 0.3s ease;
+}
+.card:hover {
+  border-color: rgba(0,245,255,0.15);
+  background: var(--bg-card-hover);
+}
+
+/* Tech badge */
+.tech-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(0,245,255,0.06);
+  border: 1px solid rgba(0,245,255,0.15);
+  color: var(--accent-cyan);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+/* Subtle grid for hero only */
+.bg-grid {
+  background-image:
+    linear-gradient(rgba(255,255,255,0.015) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.015) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+/* ── Keyframes ───────────────────────────────── */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-8px); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 6px rgba(0,245,255,0.2); }
+  50%       { box-shadow: 0 0 14px rgba(0,245,255,0.35); }
+}
+
+@keyframes rotate-slow {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes blink-cursor {
+  0%, 50%  { opacity: 1; }
+  51%, 100%{ opacity: 0; }
+}
+
+@keyframes ticker-scroll {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-33.3333%); }
+}
+
+/* Utility animation classes */
+.animate-float      { animation: float 6s ease-in-out infinite; }
+.animate-pulse-glow { animation: pulse-glow 3s ease-in-out infinite; }
+.animate-rotate-slow{ animation: rotate-slow 30s linear infinite; }
+.animate-blink      { animation: blink-cursor 1s step-end infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float,
+  .animate-pulse-glow,
+  .animate-rotate-slow,
+  .animate-blink { animation: none; }
+
+  @keyframes ticker-scroll {
+    0%, 100% { transform: translateX(0); }
+  }
+}
