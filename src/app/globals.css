@@ -2,38 +2,40 @@
 
 :root {
   /* Core palette */
-  --bg-primary: #050508;
-  --bg-secondary: #0a0a0f;
-  --bg-card: rgba(255,255,255,0.025);
-  --bg-card-hover: rgba(255,255,255,0.045);
+  --bg-primary: #0B0B0F;
+  --bg-secondary: #111827;
+  --bg-card: rgba(255, 255, 255, 0.02);
+  --bg-card-hover: rgba(255, 255, 255, 0.04);
 
   /* Accent colors */
-  --accent-cyan: #00f5ff;
-  --accent-purple: #8b5cf6;
+  --accent-cyan: #3B82F6; /* Electric Blue */
+  --accent-purple: #8B5CF6; /* Soft Purple */
   --accent-pink: #f472b6;
   --accent-green: #10b981;
 
   /* Text */
-  --text-primary: #ededf5;
-  --text-secondary: #7e7e96;
-  --text-muted: #3e3e54;
+  --text-primary: #F3F4F6; /* Silver White */
+  --text-secondary: #9CA3AF;
+  --text-muted: #4B5563;
 
   /* Borders */
-  --border: rgba(255,255,255,0.05);
-  --border-active: rgba(0,245,255,0.2);
+  --border: rgba(255, 255, 255, 0.05);
+  --border-active: rgba(59, 130, 246, 0.3);
 
   /* Gradients */
-  --grad-cyan: linear-gradient(135deg, #00f5ff, #0080ff);
-  --grad-purple: linear-gradient(135deg, #8b5cf6, #ec4899);
+  --grad-cyan: linear-gradient(135deg, #3B82F6, #8B5CF6);
+  --grad-purple: linear-gradient(135deg, #8B5CF6, #c084fc);
 
-  /* Glow — toned way down */
-  --glow-cyan: 0 0 16px rgba(0,245,255,0.15);
-  --glow-purple: 0 0 16px rgba(139,92,246,0.15);
+  /* Glow */
+  --glow-cyan: 0 0 20px rgba(59, 130, 246, 0.2);
+  --glow-purple: 0 0 20px rgba(139, 92, 246, 0.2);
 
   /* Fonts */
-  --font-display: 'Space Grotesk', sans-serif;
-  --font-body: 'Inter', sans-serif;
-  --font-mono: 'JetBrains Mono', monospace;
+  --font-display: 'Clash Display', sans-serif;
+  --font-heading: 'Satoshi', sans-serif;
+  --font-body: 'General Sans', sans-serif;
+  --font-inter: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace; /* Kept for code */
 
   /* Spacing scale */
   --section-py: 180px;
@@ -140,6 +142,9 @@ body {
 
 /* Utility classes */
 .font-display { font-family: var(--font-display); }
+.font-heading { font-family: var(--font-heading); }
+.font-body    { font-family: var(--font-body); }
+.font-inter   { font-family: var(--font-inter); }
 .font-mono    { font-family: var(--font-mono); }
 
 .text-gradient-cyan {

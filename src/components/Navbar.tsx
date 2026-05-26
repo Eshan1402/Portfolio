@@ -101,7 +101,7 @@ export default function Navbar() {
             <span
               className="font-display font-bold text-xl tracking-wider"
               style={{
-                fontFamily: 'Space Grotesk, sans-serif',
+                fontFamily: 'var(--font-display)',
                 background: 'linear-gradient(135deg, var(--accent-cyan), var(--accent-purple))',
                 WebkitBackgroundClip: 'text',
                 WebkitTextFillColor: 'transparent',
@@ -112,7 +112,7 @@ export default function Navbar() {
             </span>
             <span
               className="ml-2 text-xs tracking-[0.2em]"
-              style={{ color: 'var(--text-secondary)', fontFamily: 'JetBrains Mono, monospace' }}
+              style={{ color: 'var(--text-secondary)', fontFamily: 'var(--font-mono)' }}
             >
               .dev
             </span>
@@ -240,7 +240,7 @@ export default function Navbar() {
                   className="text-left py-2 text-lg"
                   style={{
                     color: active === item.id ? 'var(--accent-cyan)' : 'var(--text-secondary)',
-                    fontFamily: 'Space Grotesk, sans-serif',
+                    fontFamily: 'var(--font-display)',
                   }}
                 >
                   {item.label}

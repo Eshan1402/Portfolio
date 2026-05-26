@@ -38,7 +38,7 @@ export default function HeroSection() {
                 className="w-2 h-2 rounded-full bg-[#10b981] animate-pulse-glow"
                 style={{ boxShadow: '0 0 6px #10b981' }}
               />
-              <span className="text-xs tracking-[0.15em] text-[#10b981]" style={{ fontFamily: 'JetBrains Mono, monospace' }}>
+              <span className="text-xs tracking-[0.15em] text-[#10b981]" style={{ fontFamily: 'var(--font-mono)' }}>
                 OPEN TO OPPORTUNITIES
               </span>
             </motion.div>
@@ -49,7 +49,7 @@ export default function HeroSection() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.9, duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
               className="font-display text-5xl sm:text-6xl xl:text-7xl font-bold leading-[1.1] mb-6"
-              style={{ fontFamily: 'Space Grotesk, sans-serif' }}
+              style={{ fontFamily: 'var(--font-display)' }}
             >
               <span style={{ color: 'var(--text-primary)' }}>Hi, I&apos;m </span>
               <span
@@ -73,7 +73,7 @@ export default function HeroSection() {
               transition={{ delay: 1.1, duration: 0.6 }}
               className="flex items-center gap-3 mb-8"
             >
-              <span style={{ color: 'var(--text-secondary)', fontFamily: 'JetBrains Mono, monospace' }} className="text-sm">
+              <span style={{ color: 'var(--text-secondary)', fontFamily: 'var(--font-mono)' }} className="text-sm">
                 {'>'}
               </span>
               <TypeAnimation
@@ -91,7 +91,7 @@ export default function HeroSection() {
                 speed={50}
                 repeat={Infinity}
                 style={{
-                  fontFamily: 'JetBrains Mono, monospace',
+                  fontFamily: 'var(--font-mono)',
                   color: 'var(--accent-cyan)',
                   fontSize: '1rem',
                 }}
@@ -126,7 +126,7 @@ export default function HeroSection() {
                   background: 'linear-gradient(135deg, #00f5ff, #0080ff)',
                   color: '#050508',
                   boxShadow: '0 0 30px rgba(0,245,255,0.25)',
-                  fontFamily: 'Space Grotesk, sans-serif',
+                  fontFamily: 'var(--font-display)',
                 }}
                 whileHover={{ scale: 1.05, boxShadow: '0 0 50px rgba(0,245,255,0.5)' }}
                 whileTap={{ scale: 0.95 }}
@@ -145,7 +145,7 @@ export default function HeroSection() {
                   background: 'transparent',
                   border: '1px solid rgba(255,255,255,0.15)',
                   color: 'var(--text-primary)',
-                  fontFamily: 'Space Grotesk, sans-serif',
+                  fontFamily: 'var(--font-display)',
                 }}
                 whileHover={{ scale: 1.05, borderColor: 'rgba(139,92,246,0.5)', boxShadow: '0 0 20px rgba(139,92,246,0.2)' }}
                 whileTap={{ scale: 0.95 }}
@@ -161,7 +161,7 @@ export default function HeroSection() {
               transition={{ delay: 1.5, duration: 0.6 }}
               className="flex items-center gap-6 mt-10"
             >
-              <span className="text-xs tracking-[0.15em]" style={{ color: 'var(--text-muted)', fontFamily: 'JetBrains Mono, monospace' }}>
+              <span className="text-xs tracking-[0.15em]" style={{ color: 'var(--text-muted)', fontFamily: 'var(--font-mono)' }}>
                 FIND ME ON
               </span>
               <div className="flex gap-4">
@@ -257,7 +257,7 @@ export default function HeroSection() {
                   border: '1px solid rgba(0,245,255,0.3)',
                   color: 'var(--accent-cyan)',
                   backdropFilter: 'blur(10px)',
-                  fontFamily: 'JetBrains Mono, monospace',
+                  fontFamily: 'var(--font-mono)',
                   boxShadow: '0 0 20px rgba(0,245,255,0.15)',
                 }}
                 animate={{ y: [0, -4, 0] }}
@@ -273,7 +273,7 @@ export default function HeroSection() {
                   border: '1px solid rgba(139,92,246,0.3)',
                   color: '#8b5cf6',
                   backdropFilter: 'blur(10px)',
-                  fontFamily: 'JetBrains Mono, monospace',
+                  fontFamily: 'var(--font-mono)',
                   boxShadow: '0 0 20px rgba(139,92,246,0.15)',
                 }}
                 animate={{ y: [0, 4, 0] }}
@@ -293,7 +293,7 @@ export default function HeroSection() {
         transition={{ delay: 2, duration: 0.6 }}
         className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 z-10"
       >
-        <span className="text-xs tracking-[0.2em]" style={{ color: 'var(--text-muted)', fontFamily: 'JetBrains Mono, monospace' }}>
+        <span className="text-xs tracking-[0.2em]" style={{ color: 'var(--text-muted)', fontFamily: 'var(--font-mono)' }}>
           SCROLL
         </span>
         <motion.div

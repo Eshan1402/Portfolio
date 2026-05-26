@@ -104,7 +104,7 @@ export default function ExperienceSection() {
                       color,
                       background: `${color}12`,
                       border: `1px solid ${color}25`,
-                      fontFamily: 'JetBrains Mono, monospace',
+                      fontFamily: 'var(--font-mono)',
                     }}
                   >
                     {type}
@@ -118,7 +118,7 @@ export default function ExperienceSection() {
                   </div>
                   <p
                     className="text-xs leading-snug"
-                    style={{ color, fontFamily: 'JetBrains Mono, monospace' }}
+                    style={{ color, fontFamily: 'var(--font-mono)' }}
                   >
                     {year}
                   </p>
@@ -133,7 +133,7 @@ export default function ExperienceSection() {
                 >
                   <h3
                     className="text-lg font-bold mb-1"
-                    style={{ fontFamily: 'Space Grotesk, sans-serif', color: 'var(--text-primary)', letterSpacing: '-0.01em' }}
+                    style={{ fontFamily: 'var(--font-display)', color: 'var(--text-primary)', letterSpacing: '-0.01em' }}
                   >
                     {role}
                   </h3>
@@ -158,7 +158,7 @@ export default function ExperienceSection() {
                           background: `${color}08`,
                           border: `1px solid ${color}20`,
                           color,
-                          fontFamily: 'JetBrains Mono, monospace',
+                          fontFamily: 'var(--font-mono)',
                         }}
                       >
                         {tag}

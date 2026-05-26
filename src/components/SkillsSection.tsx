@@ -64,7 +64,7 @@ function SkillBar({ name, level, color, icon, delay }: {
             {name}
           </span>
         </div>
-        <span className="text-xs" style={{ color, fontFamily: 'JetBrains Mono, monospace' }}>
+        <span className="text-xs" style={{ color, fontFamily: 'var(--font-mono)' }}>
           {level}%
         </span>
       </div>
@@ -141,7 +141,7 @@ export default function SkillsSection() {
                 />
                 <h3
                   className="text-base font-semibold"
-                  style={{ fontFamily: 'Space Grotesk, sans-serif', color: 'var(--text-primary)' }}
+                  style={{ fontFamily: 'var(--font-display)', color: 'var(--text-primary)' }}
                 >
                   {cat.label}
                 </h3>

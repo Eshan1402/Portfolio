@@ -49,13 +49,15 @@ function ProjectCard({ project, index }: { project: typeof projects[0]; index: n
       initial={{ opacity: 0, y: 48 }}
       animate={isInView ? { opacity: 1, y: 0 } : {}}
       transition={{ delay: index * 0.12, duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-      className="group rounded-2xl overflow-hidden flex flex-col h-full"
+      className="group rounded-2xl overflow-hidden flex flex-col h-full backdrop-blur-xl"
       style={{
-        background: `${project.color}05`,
+        background: `linear-gradient(135deg, rgba(255,255,255,0.02), ${project.color}05)`,
         border: `1px solid ${project.color}18`,
       }}
       whileHover={{
-        boxShadow: `0 8px 32px ${project.color}12`,
+        boxShadow: `0 12px 40px ${project.color}20`,
+        borderColor: `${project.color}40`,
+        scale: 1.02,
       }}
     >
       {/* Top accent bar */}
@@ -100,14 +102,14 @@ function ProjectCard({ project, index }: { project: typeof projects[0]; index: n
         {/* Meta + title */}
         <div
           className="text-xs tracking-[0.12em] mb-2"
-          style={{ color: project.color, fontFamily: 'JetBrains Mono, monospace' }}
+          style={{ color: project.color, fontFamily: 'var(--font-mono)' }}
         >
           {project.subtitle}
         </div>
         <h3
           className="text-lg font-bold mb-4"
           style={{
-            fontFamily: 'Space Grotesk, sans-serif',
+            fontFamily: 'var(--font-display)',
             color: 'var(--text-primary)',
             letterSpacing: '-0.01em',
             lineHeight: 1.3,
@@ -143,7 +145,7 @@ function ProjectCard({ project, index }: { project: typeof projects[0]; index: n
                 background: `${project.color}07`,
                 border: `1px solid ${project.color}18`,
                 color: project.color,
-                fontFamily: 'JetBrains Mono, monospace',
+                fontFamily: 'var(--font-mono)',
               }}
             >
               {tag}

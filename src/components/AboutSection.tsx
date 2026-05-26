@@ -33,7 +33,7 @@ const fadeUp = {
   visible: (i = 0) => ({
     opacity: 1,
     y: 0,
-    transition: { duration: 0.65, delay: i * 0.1, ease: [0.22, 1, 0.36, 1] },
+    transition: { duration: 0.65, delay: i * 0.1, ease: [0.22, 1, 0.36, 1] as const },
   }),
 };
 
@@ -124,7 +124,7 @@ export default function AboutSection() {
                   <div
                     className="text-3xl font-bold mb-1.5"
                     style={{
-                      fontFamily: 'Space Grotesk, sans-serif',
+                      fontFamily: 'var(--font-display)',
                       background: 'linear-gradient(135deg, #00f5ff, #8b5cf6)',
                       WebkitBackgroundClip: 'text',
                       WebkitTextFillColor: 'transparent',
@@ -135,7 +135,7 @@ export default function AboutSection() {
                   </div>
                   <div
                     className="text-xs leading-snug"
-                    style={{ color: 'var(--text-muted)', fontFamily: 'JetBrains Mono, monospace' }}
+                    style={{ color: 'var(--text-muted)', fontFamily: 'var(--font-mono)' }}
                   >
                     {label}
                   </div>
@@ -180,7 +180,7 @@ export default function AboutSection() {
                   <div>
                     <h3
                       className="font-semibold text-base mb-2"
-                      style={{ fontFamily: 'Space Grotesk, sans-serif', color: 'var(--text-primary)' }}
+                      style={{ fontFamily: 'var(--font-display)', color: 'var(--text-primary)' }}
                     >
                       {label}
                     </h3>

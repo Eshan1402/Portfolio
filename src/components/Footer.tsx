@@ -17,7 +17,7 @@ export default function Footer() {
             <span
               className="font-display text-xl font-bold"
               style={{
-                fontFamily: 'Space Grotesk, sans-serif',
+                fontFamily: 'var(--font-display)',
                 background: 'linear-gradient(135deg, #00f5ff, #8b5cf6)',
                 WebkitBackgroundClip: 'text',
                 WebkitTextFillColor: 'transparent',
@@ -29,7 +29,7 @@ export default function Footer() {
           </div>
 
           {/* Copyright */}
-          <p className="text-xs text-center" style={{ color: 'var(--text-muted)', fontFamily: 'JetBrains Mono, monospace' }}>
+          <p className="text-xs text-center" style={{ color: 'var(--text-muted)', fontFamily: 'var(--font-mono)' }}>
             © {year} Eshan Saxena. Crafted with ⚡ and lots of ☕
           </p>
 
@@ -41,7 +41,7 @@ export default function Footer() {
               color: 'var(--text-muted)',
               background: 'rgba(255,255,255,0.03)',
               border: '1px solid rgba(255,255,255,0.06)',
-              fontFamily: 'JetBrains Mono, monospace',
+              fontFamily: 'var(--font-mono)',
             }}
             whileHover={{ color: 'var(--accent-cyan)', borderColor: 'rgba(0,245,255,0.3)' }}
           >

@@ -29,7 +29,7 @@ export default function ContactSection() {
     outline: 'none',
     transition: 'all 0.3s ease',
     boxShadow: focused === field ? '0 0 20px rgba(0,245,255,0.08)' : 'none',
-    fontFamily: 'Inter, sans-serif',
+    fontFamily: 'var(--font-inter)',
     borderRadius: '12px',
     padding: '14px 18px',
     width: '100%',
@@ -81,13 +81,13 @@ export default function ContactSection() {
         >
           <span
             className="inline-block text-xs tracking-[0.3em] mb-4"
-            style={{ color: 'var(--accent-cyan)', fontFamily: 'JetBrains Mono, monospace' }}
+            style={{ color: 'var(--accent-cyan)', fontFamily: 'var(--font-mono)' }}
           >
             05 / CONTACT
           </span>
           <h2
             className="text-4xl sm:text-5xl font-bold mb-4"
-            style={{ fontFamily: 'Space Grotesk, sans-serif', color: 'var(--text-primary)' }}
+            style={{ fontFamily: 'var(--font-display)', color: 'var(--text-primary)' }}
           >
             Let&apos;s Build{' '}
             <span
@@ -117,7 +117,7 @@ export default function ContactSection() {
             <div>
               <h3
                 className="text-2xl font-bold mb-4"
-                style={{ fontFamily: 'Space Grotesk, sans-serif', color: 'var(--text-primary)' }}
+                style={{ fontFamily: 'var(--font-display)', color: 'var(--text-primary)' }}
               >
                 Ready to collaborate?
               </h3>
@@ -156,7 +156,7 @@ export default function ContactSection() {
                     </svg>
                   </div>
                   <div>
-                    <div className="font-medium text-sm" style={{ color: 'var(--text-primary)', fontFamily: 'Space Grotesk, sans-serif' }}>
+                    <div className="font-medium text-sm" style={{ color: 'var(--text-primary)', fontFamily: 'var(--font-display)' }}>
                       {label}
                     </div>
                     <div className="text-xs" style={{ color: 'var(--text-muted)' }}>
@@ -184,7 +184,7 @@ export default function ContactSection() {
           >
             <form onSubmit={handleSubmit} className="space-y-5">
               <div>
-                <label className="block text-xs tracking-[0.1em] mb-2" style={{ color: 'var(--text-muted)', fontFamily: 'JetBrains Mono, monospace' }}>
+                <label className="block text-xs tracking-[0.1em] mb-2" style={{ color: 'var(--text-muted)', fontFamily: 'var(--font-mono)' }}>
                   YOUR NAME
                 </label>
                 <input
@@ -201,7 +201,7 @@ export default function ContactSection() {
               </div>
 
               <div>
-                <label className="block text-xs tracking-[0.1em] mb-2" style={{ color: 'var(--text-muted)', fontFamily: 'JetBrains Mono, monospace' }}>
+                <label className="block text-xs tracking-[0.1em] mb-2" style={{ color: 'var(--text-muted)', fontFamily: 'var(--font-mono)' }}>
                   EMAIL ADDRESS
                 </label>
                 <input
@@ -218,7 +218,7 @@ export default function ContactSection() {
               </div>
 
               <div>
-                <label className="block text-xs tracking-[0.1em] mb-2" style={{ color: 'var(--text-muted)', fontFamily: 'JetBrains Mono, monospace' }}>
+                <label className="block text-xs tracking-[0.1em] mb-2" style={{ color: 'var(--text-muted)', fontFamily: 'var(--font-mono)' }}>
                   MESSAGE
                 </label>
                 <textarea
@@ -246,7 +246,7 @@ export default function ContactSection() {
                   color: sent ? '#10b981' : '#050508',
                   border: sent ? '1px solid rgba(16,185,129,0.4)' : 'none',
                   boxShadow: sent ? 'none' : '0 0 30px rgba(0,245,255,0.25)',
-                  fontFamily: 'Space Grotesk, sans-serif',
+                  fontFamily: 'var(--font-display)',
                   cursor: sending ? 'not-allowed' : 'pointer',
                   opacity: sending ? 0.7 : 1,
                 }}

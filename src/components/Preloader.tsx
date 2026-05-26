@@ -56,7 +56,7 @@ export default function Preloader() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2, duration: 0.6 }}
             className="font-display text-3xl font-bold tracking-widest text-gradient-cyan mb-8"
-            style={{ fontFamily: 'Space Grotesk, sans-serif', letterSpacing: '0.2em' }}
+            style={{ fontFamily: 'var(--font-display)', letterSpacing: '0.2em' }}
           >
             ESHAN
           </motion.div>
@@ -76,7 +76,7 @@ export default function Preloader() {
 
           <motion.p
             className="mt-4 text-xs tracking-[0.3em] text-[#4a4a5e] font-mono"
-            style={{ fontFamily: 'JetBrains Mono, monospace' }}
+            style={{ fontFamily: 'var(--font-mono)' }}
             animate={{ opacity: [0.4, 1, 0.4] }}
             transition={{ duration: 1.5, repeat: Infinity }}
           >
